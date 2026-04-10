@@ -1,0 +1,17 @@
+{
+  "Name": "HTML2Markdown",
+  "Description": "Build a markdown site mirror for your traditional html site",
+  "Screenshot": "./screenshot.png",
+  "CodePackage": "./html2md.tar.gz",
+  "BuildCommand": "bash build.sh",
+  "InstallCommand": "npm install",
+  "OutDir": "dist",
+  "RootDir": "",
+  "Envs": [
+    {
+      "Name": "HTML2MD_UPSTREAM",
+      "Description": "The upstream url of the html site",
+      "Required": true
+    }
+  ]
+}

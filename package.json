@@ -1,0 +1,14 @@
+{
+  "name": "html2md",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.js"
+  },
+  "dependencies": {
+    "turndown": "^7.2.4"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
